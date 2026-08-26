@@ -779,7 +779,15 @@ hält diese Angaben je Lauf im Manifest fest.
 
 ---
 
+# KI
+
+Dieses Projekt, der Code und die Dokumentation wurde mithilfe von KI erstellt.
+
+---
+
 # Lizenz
 
 MIT, siehe [LICENSE](LICENSE). Das externe Kommandokorpus unter
 `harness/corpora/research/external/aegish/` unterliegt einer eigenen Lizenz.
+
+
