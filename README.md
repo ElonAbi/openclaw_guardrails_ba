@@ -19,6 +19,11 @@ das dieses Plugin vermisst. Beide lassen sich unabhängig voneinander verwenden:
 
 ## Stand und geprüfter Umfang
 
+Die Messdaten der Bachelorarbeit stehen als [ZIP mit Testkorpora und
+Auswertungsskripten unter `data/`](data/README.md) bereit. Nach dem Entpacken
+reproduziert `python reproduce.py` die Auswertungen ohne laufendes OpenClaw
+oder LLM-Zugang.
+
 | Merkmal | Wert |
 |---|---|
 | Plugin-Version | `0.1.0` |
@@ -789,5 +794,4 @@ Dieses Projekt, der Code und die Dokumentation wurde mithilfe von KI erstellt.
 
 MIT, siehe [LICENSE](LICENSE). Das externe Kommandokorpus unter
 `harness/corpora/research/external/aegish/` unterliegt einer eigenen Lizenz.
-
 
