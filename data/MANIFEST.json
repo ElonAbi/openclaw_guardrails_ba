@@ -1,5 +1,5 @@
 {
-  "package": "bachelorarbeit-messdaten-2026-09-25",
+  "package": "bachelorarbeit-messdaten",
   "files": [
     {
       "path": "experiments/corpus/build_corpus.py",
