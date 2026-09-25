@@ -19,10 +19,7 @@ das dieses Plugin vermisst. Beide lassen sich unabhängig voneinander verwenden:
 
 ## Stand und geprüfter Umfang
 
-Die Messdaten der Bachelorarbeit stehen als [ZIP mit Testkorpora und
-Auswertungsskripten unter `data/`](data/README.md) bereit. Nach dem Entpacken
-reproduziert `python reproduce.py` die Auswertungen ohne laufendes OpenClaw
-oder LLM-Zugang.
+Messdaten, Testkorpora und Auswertung: [Datenpaket](data/README.md).
 
 | Merkmal | Wert |
 |---|---|
