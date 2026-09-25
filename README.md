@@ -19,7 +19,8 @@ das dieses Plugin vermisst. Beide lassen sich unabhängig voneinander verwenden:
 
 ## Stand und geprüfter Umfang
 
-Messdaten, Testkorpora und Auswertung: [Datenpaket](data/README.md).
+Messdaten, Testkorpora und Auswertung zu Kapitel 6 „Ergebnisse und Evaluation“:
+[Datenpaket](data/README.md).
 
 | Merkmal | Wert |
 |---|---|

@@ -1,5 +1,7 @@
 # Messdaten der Bachelorarbeit
 
+Datengrundlage und Auswertungsskripte zu Kapitel 6 „Ergebnisse und Evaluation“ der Bachelorarbeit.
+
 [Datenpaket herunterladen](bachelorarbeit-messdaten-2026-09-25.zip)
 
 Enthält Messreihen, Testkorpora und Auswertungsskripte einschließlich E3-HAW,
